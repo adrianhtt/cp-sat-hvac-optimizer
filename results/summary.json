@@ -1,0 +1,75 @@
+{
+  "surrogate": {
+    "r2": 0.9988076584933799,
+    "mae": 0.5554827574425615,
+    "n_train": 6750,
+    "n_test": 2250
+  },
+  "exactness": {
+    "n_zones": 4,
+    "n_rows": 40,
+    "grid_combos": 300,
+    "match_pct": 100.0,
+    "max_gap_kw": 0.0
+  },
+  "hard_problem": {
+    "n_zones": 8,
+    "n_decisions": 60,
+    "search_space": 240000,
+    "bayesian_suboptimal_pct": 15.0,
+    "bayesian_mean_gap_pct": 0.039375841017957346,
+    "bayesian_worst_gap_pct": 0.6838670192895777,
+    "speedup_cpsat_vs_bayesian": 43.180861569752786
+  },
+  "summary": {
+    "Bayesian (skopt)": {
+      "mean_impr_pct": 14.4114,
+      "median_impr_pct": 12.5536,
+      "mean_solve_ms": 6073.6846
+    },
+    "CP-SAT (exact)": {
+      "mean_impr_pct": 14.4457,
+      "median_impr_pct": 12.656,
+      "mean_solve_ms": 140.6569
+    }
+  },
+  "scalability": [
+    {
+      "n_zones": 3,
+      "grid_combos": 140,
+      "cpsat_ms": 165.2660369873047,
+      "status": "OPTIMAL"
+    },
+    {
+      "n_zones": 5,
+      "grid_combos": 4032,
+      "cpsat_ms": 188.58599662780762,
+      "status": "OPTIMAL"
+    },
+    {
+      "n_zones": 7,
+      "grid_combos": 60000,
+      "cpsat_ms": 219.2528247833252,
+      "status": "OPTIMAL"
+    },
+    {
+      "n_zones": 9,
+      "grid_combos": 614400,
+      "cpsat_ms": 185.46700477600098,
+      "status": "OPTIMAL"
+    },
+    {
+      "n_zones": 11,
+      "grid_combos": 41472000,
+      "cpsat_ms": 215.32177925109863,
+      "status": "OPTIMAL"
+    },
+    {
+      "n_zones": 13,
+      "grid_combos": 3048192000,
+      "cpsat_ms": 243.23487281799316,
+      "status": "OPTIMAL"
+    }
+  ],
+  "runtime_s": 377.5
+}
